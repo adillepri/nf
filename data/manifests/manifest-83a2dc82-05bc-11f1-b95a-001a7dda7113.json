@@ -1,0 +1,55 @@
+{
+    "version": "0.0.113",
+    "plot_id": "83a2dc82-05bc-11f1-b95a-001a7dda7113",
+    "output_directory": "D:/pixplot/sites/pixplot_capas_2026_v3",
+    "layouts": {
+        "umap": {
+            "variants": [
+                {
+                    "n_neighbors": 15,
+                    "min_dist": 0.01,
+                    "layout": "D:/pixplot/sites/pixplot_capas_2026_v3\\data\\layouts\\umap-83a2dc82-05bc-11f1-b95a-001a7dda7113.json",
+                    "jittered": "D:/pixplot/sites/pixplot_capas_2026_v3\\data\\layouts\\umap-jittered-83a2dc82-05bc-11f1-b95a-001a7dda7113.json"
+                }
+            ]
+        },
+        "alphabetic": {
+            "layout": "D:/pixplot/sites/pixplot_capas_2026_v3\\data\\layouts\\grid-83a2dc82-05bc-11f1-b95a-001a7dda7113.json"
+        },
+        "grid": {
+            "layout": "D:/pixplot/sites/pixplot_capas_2026_v3\\data\\layouts\\rasterfairy-83a2dc82-05bc-11f1-b95a-001a7dda7113.json"
+        },
+        "categorical": false,
+        "date": {
+            "layout": "D:/pixplot/sites/pixplot_capas_2026_v3\\data\\layouts\\timeline-83a2dc82-05bc-11f1-b95a-001a7dda7113.json",
+            "labels": "D:/pixplot/sites/pixplot_capas_2026_v3\\data\\layouts\\timeline-labels-83a2dc82-05bc-11f1-b95a-001a7dda7113.json"
+        },
+        "geographic": null,
+        "custom": null
+    },
+    "initial_layout": "umap",
+    "point_sizes": {
+        "min": 0,
+        "grid": 0.045454545454545456,
+        "max": 0.05454545454545454,
+        "scatter": 0.009090909090909092,
+        "initial": 0.009090909090909092,
+        "categorical": 0.02727272727272727,
+        "geographic": 0.0011363636363636365,
+        "date": 0.02857142857142857
+    },
+    "imagelist": "D:/pixplot/sites/pixplot_capas_2026_v3\\data\\imagelists\\imagelist-83a2dc82-05bc-11f1-b95a-001a7dda7113.json",
+    "atlas_dir": "D:/pixplot/sites/pixplot_capas_2026_v3\\data\\atlases\\83a2dc82-05bc-11f1-b95a-001a7dda7113",
+    "metadata": true,
+    "default_hotspots": "D:/pixplot/sites/pixplot_capas_2026_v3\\data\\hotspots\\hotspot-83a2dc82-05bc-11f1-b95a-001a7dda7113.json",
+    "custom_hotspots": "D:/pixplot/sites/pixplot_capas_2026_v3\\data\\hotspots\\user_hotspots.json",
+    "gzipped": false,
+    "config": {
+        "sizes": {
+            "atlas": 2048,
+            "cell": 32,
+            "lod": 128
+        }
+    },
+    "creation_date": "09-February-2026-10:39:26"
+}
